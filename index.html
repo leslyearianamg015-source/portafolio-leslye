@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leslye Ariana | Portafolio</title>
+
+  <!-- Tipografías elegidas: Staatliches, Acme e Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Acme&family=Inter:wght@300;400;500;600;700&family=Staatliches&display=swap" rel="stylesheet">
+
+  <!-- Conexión con la hoja de estilos -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/proyectos.css">
+</head>
+<body>
+  <!-- Navegación principal -->
+  <header class="header">
+    <nav class="nav">
+      <a class="logo" href="#inicio">LESLYE <span>ARIANA</span></a>
+      <ul>
+        <li><a href="#sobre-mi">SOBRE MÍ</a></li>
+        <li><a href="#areas">ÁREAS</a></li>
+        <li><a href="#proyectos">PROYECTOS</a></li>
+        <li><a href="#contacto">CONTACTO</a></li>
+      </ul>
+
+       <!-- Control CSS para activar o desactivar el tema oscuro sin JavaScript. -->
+      <div class="theme-switch">
+        <input type="checkbox" id="theme-toggle" aria-label="Activar modo oscuro">
+        <label for="theme-toggle">
+          <span class="theme-sun" aria-hidden="true">☀</span>
+          <span class="theme-label">Modo oscuro</span>
+          <span class="theme-moon" aria-hidden="true">☾</span>
+        </label>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PORTADA: después se reemplazan los espacios por fotografías -->
+    <section class="hero paper" id="inicio">
+      <div class="hero-copy">
+        <p class="kicker">PORTAFOLIO CREATIVO · 2026</p>
+        <h1>LESLYE<br><span>ARIANA</span></h1>
+        <div class="hero-meta">
+          <h2>DISEÑADORA<br>GRÁFICA</h2>
+          <p>Ideas que toman forma<br>a través del diseño.</p>
+        </div>
+      </div>
+      <div class="hero-collage">
+        <!-- FOTO PRINCIPAL -->
+        <div class="photo main-photo placeholder">
+          <img src="ASSETS/img/Conejo.jpeg" alt="Conejo" class="hero-image">
+        </div>
+        <!-- IMAGEN 02 -->
+        <div class="photo scrap scrap-a placeholder">
+          <img src="ASSETS/img/Infografia azul.jpg" alt="Infografía Azul" class="hero-image">
+        </div>
+        <!-- IMAGEN 03 -->
+        <div class="photo scrap scrap-b placeholder">
+          <img src="ASSETS/img/Cartel tipográfico.jpg" alt="Cartel" class="hero-image">
+        </div>
+        <div class="sticker">DISEÑO<br>CON IDEAS</div>
+      </div>
+      <a class="scroll" href="#sobre-mi">DESLIZA PARA EXPLORAR ↓</a>
+    </section>
+
+    <!-- PRESENTACIÓN PERSONAL -->
+    <section class="about" id="sobre-mi">
+      <div class="about-photo">
+         <img src="ASSETS/img/Sobre mí.jpg" alt="Fotografía de presentación">
+      </div>
+      <article class="about-card">
+        <p class="kicker blue">CONÓCEME</p>
+        <h2>SOBRE <span>MÍ.</span></h2>
+        <p class="signature">Leslye Ariana Morales García</p>
+        <div class="rule"></div>
+        <p>¡Hola! soy una estudiante de Diseño Gráfico en la UAEM, con el interés en el diseño editorial e ilustración. Mi objetivo como diseñadora es que mis diseños además de comunicar, también inspiren y provoquen una reacción.</p>
+        <div class="tags"><span>CREATIVIDAD</span><span>DISEÑO</span><span>EXPLORACIÓN</span></div>
+      </article>
+      <span class="about-number">01</span>
+    </section>
+
+    <!-- ÁREAS DE ESPECIALIDAD -->
+    <section class="areas" id="areas">
+      <p class="kicker">LO QUE ME GUSTA CREAR</p>
+      <h2>¿MI <span>ESPECIALIDAD?</span></h2>
+      <p>Distintas formas de comunicar a través de imágenes, formas y conceptos.</p>
+      <div class="area-list">
+        <span>DIBUJO</span><span>ILUSTRACIÓN</span>
+        <span>DISEÑO EDITORIAL</span><span>INFOGRAFÍAS</span><span>PACKAGING</span>
+      </div>
+    </section>
+
+    <!-- GALERÍA: cada bloque ya tiene espacios para los trabajos reales -->
+    <section id="proyectos">
+      <div class="works-heading paper">
+        <p class="kicker">UNA SELECCIÓN DE MI TRABAJO</p>
+        <h2>MIS <span>PROYECTOS</span></h2>
+        <p>Ideas, procesos y proyectos que cuentan historias visuales.</p>
+      </div>
+
+      <section class="project light">
+        <div class="project-head"><small>01 / 05</small><div><p class="kicker">IDENTIDAD Y CONCEPTO</p><h3>DIBUJO</h3></div><p>Construcción de identidades visuales y universos de marca.</p></div>
+        <div class="gallery three drawing">
+           <!-- DIBUJO 1 -->
+    <div class="work placeholder project-card">
+      <img src="ASSETS/img/Bufon.jpeg" alt="Bufón">
+      <div class="project-description">
+            <h4>El bufón</h4>
+            <p>
+                Dibujo de un personaje inspirado en
+                la estética de los bufones tradicionales.
+                Combina colores vibrantes, líneas definidas
+                y elementos decorativos para crear una
+                composición expresiva.
+            </p></div>
+            </div>
+          <!-- DIBUJO 2 -->
+    <div class="work placeholder project-card">
+      <img src="ASSETS/img/Dibujos.jpeg" alt="Colección de dibujos">
+       <div class="project-description">
+            <h4>Universo de ilustraciones</h4>
+            <p>
+                Colección de ilustraciones que explora
+                diferentes personajes, objetos y elementos
+                de la cultura visual. Utiliza colores
+                llamativos y diversas composiciones
+                para experimentar con el dibujo.
+            </p></div>
+            </div>
+            <!-- DIBUJO 3 -->
+    <div class="work placeholder project-card">
+        <img src="ASSETS/img/Planta.jpeg" alt="Planta">
+         <div class="project-description">
+            <h4>Naturaleza tropical</h4>
+            <p>
+                Dibujo botánica inspirada en las
+                formas orgánicas de la naturaleza.
+                Destaca el uso de tonalidades verdes
+                y azules para representar hojas
+                tropicales mediante una composición
+                equilibrada.
+            </p></div>
+    </div>
+      </section>
+
+      <section class="project blue-bg">
+        <div class="project-head"><small>02 / 05</small><div><p class="kicker">TRAZOS E IDEAS</p><h3>ILUSTRACIÓN</h3></div><p>Exploración de estilos, técnicas y recursos visuales.</p></div>
+        <div class="gallery four illustrations">
+           <!-- ILUSTRACIÓN 1 -->
+    <div class="work placeholder project-card">
+      <img src="ASSETS/img/Tortugas.jpeg" alt="Ilustración de las Tortugas Ninja">
+      <div class="project-description">
+            <h4>Teenage Mutant Ninja Turtles</h4>
+            <p>
+                Ilustración digital de los cuatro personajes
+                de las Tortugas Ninja, con colores contrastantes,
+                contornos definidos y una composición dinámica
+                dentro de un marco circular.
+            </p></div>
+    </div>
+ <!-- ILUSTRACIÓN 2 -->
+    <div class="work placeholder project-card">
+      <img src="ASSETS/img/Personaje.jpeg" alt="Ilustración de Rafael">
+      <div class="project-description">
+            <h4>Raphael: Ilustración de personaje</h4>
+            <p>
+                Ilustración digital inspirada en Raphael,
+                de las Tortugas Ninja. Destaca el uso de
+                colores vibrantes y proporciones caricaturescas para crear
+                una representación estilizada del personaje.
+            </p></div>
+    </div>
+           <!-- ILUSTRACIÓN 3 -->
+    <div class="work placeholder project-card">
+      <img src="ASSETS/img/Reloj.jpg" alt="Ilustración digital de reloj">
+      <div class="project-description">
+            <h4>Reloj: Ilustración de producto</h4>
+            <p>
+                Ilustración digital de un reloj de pulsera
+                que utiliza formas geométricas, colores
+                planos y sombras para representar el
+                volumen y los detalles del objeto mediante
+                un estilo vectorial.
+            </p></div>
+    </div>
+          <!-- ILUSTRACIÓN 4 -->
+    <div class="work placeholder project-card">
+      <img src="ASSETS/img/Calendario.jpg" alt="Calendaro">
+      <div class="project-description">
+            <h4>Calendario ilustrado</h4>
+            <p>
+                Diseño de calendario ilustrado que combina
+                personajes, elementos naturales y composiciones
+                creativas para representar diferentes meses
+                del año.
+            </p></div>
+        </div>
+      </section>
+
+      <section class="project light">
+        <div class="project-head"><small>03 / 05</small><div><p class="kicker">DISEÑO Y COMPOSICIÓN</p><h3>EDITORIAL</h3></div><p>Publicaciones, páginas y sistemas de composición.</p></div>
+        <div class="gallery three editorial">
+<div class="work placeholder project-card"><img src="ASSETS/img/Revista.jpg" alt="Mockup editorial de revista"><div class="project-description"><h4>Mockup editorial de revista</h4><p>Presentación de una revista abierta que destaca la composición de fotografías, tipografía y espacios en una doble página.</p></div></div>
+<div class="work placeholder tall project-card"><img src="ASSETS/img/Triptico 1_page-0002.jpg" alt="Tríptico Lufthansa"><div class="project-description"><h4>Tríptico Lufthansa</h4><p>Diseño de folleto promocional de viajes que combina ilustraciones, información y una paleta de azul y naranja.</p></div></div>
+<div class="work placeholder project-card"><img src="ASSETS/img/Díptico1.jpg" alt="Díptico Lufthansa"><div class="project-description"><h4>Díptico de Lufthansa</h4><p>Diseño de un díptico corporativo que combina formas geométricas, tipografía y los colores institucionales de Lufthansa.</p></div></div>
+        </div>
+      </section>
+
+      <section class="project blue-bg">
+        <div class="project-head"><small>04 / 05</small><div><p class="kicker">MENSAJES VISUALES</p><h3>POSTER DESIGN</h3></div><p>Carteles y piezas gráficas para comunicar ideas.</p></div>
+        <div class="gallery three posters">
+<div class="poster-placeholder project-card"><img src="ASSETS/img/Poster.jpg" alt="Core Tulum: cartel de evento"><div class="project-description"><h4>Core Tulum: cartel de evento</h4><p>Cartel promocional de temática musical con composición fotográfica, tonos azules y tipografía de gran formato.</p></div></div>
+<div class="poster-placeholder project-card"><img src="ASSETS/img/Infografía de los 5 sentidos.jpg" alt="Los 5 sentidos"><div class="project-description"><h4>Los 5 sentidos</h4><p>Infografía educativa que explica cómo la vista, el oído, el olfato, el gusto y el tacto se relacionan con el cerebro.</p></div></div>
+<div class="poster-placeholder project-card"><img src="ASSETS/img/Olimpiada.jpg" alt="Olimpiada"><div class="project-description"><h4>Cartel de la Olimpiada</h4><p>Cartel inspirado en la identidad gráfica de los Juegos Olímpicos de México 1968, que combina fotografía histórica en blanco y negro, tipografía expresiva y colores contrastantes para representar la relación entre diseño, cultura y movimiento social.</p></div></div>
+        </div>
+      </section>
+
+      <section class="project light">
+        <div class="project-head"><small>05 / 05</small><div><p class="kicker">FORMA Y PRESENTACIÓN</p><h3>PACKAGING</h3></div><p>Diseño de empaques, etiquetas y aplicaciones de marca.</p></div>
+        <div class="gallery three">
+          <!-- PACKAGING 1 -->
+    <div class="work placeholder project-card">
+      <img src="ASSETS/img/Etiqueta.jpeg" alt="Etiqueta de jarabe de chocolate Velka">
+      <div class="project-description">
+            <h4>Velka: Jarabe de chocolate</h4>
+
+            <p>
+                Diseño de etiqueta para jarabe de chocolate,
+                inspirado en la estética italiana. Combina
+                tonos marrones y dorados, ilustraciones
+                arquitectónicas y una tipografía elegante
+                para transmitir una identidad premium.
+            </p>
+        </div>
+      </div>
+          <!-- PACKAGING 2 -->
+    <div class="work placeholder project-card">
+      <img src="ASSETS/img/Barra.jpeg" alt="Empaque de barra de chocolate Velka">
+        <div class="project-description">
+            <h4>Velka: Barra de chocolate</h4>
+            <p>
+                Diseño de empaque para barra de chocolate
+                que integra una paleta azul y dorada,
+                elementos ilustrativos y patrones
+                decorativos para crear una identidad
+                visual atractiva y coherente.
+            </p></div>
+          </div>
+           <!-- PACKAGING 3 -->
+    <div class="work placeholder project-card">
+      <img src="ASSETS/img/Display.jpeg" alt="Packaging Teenage Mutant Ninja Turtles">
+       <div class="project-description">
+            <h4>Teenage Mutant Ninja Turtles</h4>
+            <p>
+                Diseño de packaging y exhibidor comercial
+                inspirado en las Tortugas Ninja. Utiliza
+                colores vibrantes, ilustraciones de
+                personajes y elementos urbanos para
+                desarrollar una propuesta visual dinámica.
+            </p>
+        </div>
+    </div>
+      </section>
+    </section>
+
+    <!-- CONTACTO: aquí se añadirán correo y redes cuando estén disponibles -->
+    <section class="contact" id="contacto">
+      <p class="kicker">¿TIENES UNA IDEA?</p>
+      <h2>HAGAMOS ALGO<br><span>CREATIVO.</span></h2>
+       <p class="contact-intro">Si tienes un proyecto en mente, escríbeme o encuentra mis trabajos en redes sociales.</p>
+
+        <!-- Formulario HTML sin JavaScript. Cambia el correo de destino en el atributo action. -->
+      <form class="contact-form" action="mailto:TU_CORREO@EJEMPLO.COM" method="post" enctype="text/plain">
+        <div class="form-field">
+          <label for="contact-name">Nombre</label>
+          <input type="text" id="contact-name" name="Nombre" placeholder="Escribe tu nombre" autocomplete="name" required>
+        </div>
+
+        <div class="form-field">
+          <label for="contact-email">Dirección de correo electrónico</label>
+          <input type="email" id="contact-email" name="Correo" placeholder="nombre@correo.com" autocomplete="email" required>
+        </div>
+
+        <div class="form-field form-message">
+          <label for="contact-message">Mensaje</label>
+          <textarea id="contact-message" name="Mensaje" rows="4" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+        </div>
+
+        <!-- Al enviarse, el navegador intenta abrir la aplicación de correo configurada. -->
+        <button class="contact-submit" type="submit">ENVIAR MENSAJE ↗</button>
+      </form>
+
+      <!-- Datos personales: sustituye los textos y el correo de ejemplo por los definitivos. -->
+      <div class="contact-details">
+        <p><strong>Nombre:</strong> Leslye Ariana Morales García</p>
+        <p><strong>Correo:</strong> <a href="mailto:leslyeariana.mg.015@gmail.com" class="boton-contacto">Enviar correo</a>
+      </div>
+
+       <!-- Enlaces de redes: reemplaza cada href="#" por la URL completa de tu perfil. -->
+      <div class="social-links" aria-label="Redes sociales">
+        <a class="social-link" href="https://www.instagram.com/l33sp_q?cnvx=Zmw5YWh6bDFrZWl6" target="_blank" rel="noopener noreferrer" aria-label="Visitar Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="18" cy="6" r="1" class="icon-dot"></circle></svg>
+          <span>Instagram</span>
+        </a>
+        <a class="social-link" href="https://www.facebook.com/share/1A6qK9evKF/" target="_blank" rel="noopener noreferrer" aria-label="Visitar Facebook">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h1.7V1.4C17 1.2 15.8 1 14.5 1 11.5 1 10 2.8 10 6v3H7v4h3v8z"></path></svg>
+          <span>Facebook</span>
+        </a>
+         </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <a class="logo" href="#inicio">LESLYE ARIANA</a>
+    <p>LESLYE ARIANA MORALES GARCÍA · PORTAFOLIO DE DISEÑO GRÁFICO</p>
+    <a href="#inicio">VOLVER ARRIBA ↑</a>
+  </footer>
+</body>
+</html>
